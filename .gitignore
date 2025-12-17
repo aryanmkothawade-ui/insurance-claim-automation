@@ -1,0 +1,27 @@
+# Virtual Environments (VERY IMPORTANT)
+venv/
+backend/venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# ML artifacts
+mlruns/
+models/
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
